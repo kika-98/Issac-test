@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>_0212</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Новая папка\**" />
+    <EmbeddedResource Remove="Новая папка\**" />
+    <None Remove="Новая папка\**" />
+    <Page Remove="Новая папка\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="IMG\118collectibles.png" />
+    <None Remove="IMG\81collectibles.png" />
+    <None Remove="IMG\Brimstone.png" />
+    <None Remove="IMG\crickethead.png" />
+    <None Remove="IMG\deadcat.png" />
+    <None Remove="IMG\devilroom.png" />
+    <None Remove="IMG\headguppy.png" />
+    <None Remove="IMG\list.png" />
+    <None Remove="IMG\paw.png" />
+    <None Remove="IMG\q1.png" />
+    <None Remove="IMG\ROOM.png" />
+    <None Remove="IMG\tail %282%29.png" />
+    <None Remove="IMG\tail.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="IMG\118collectibles.png" />
+    <Content Include="IMG\81collectibles.png" />
+    <Content Include="IMG\Brimstone.png" />
+    <Content Include="IMG\crickethead.png" />
+    <Content Include="IMG\deadcat.png" />
+    <Content Include="IMG\devilroom.png" />
+    <Content Include="IMG\headguppy.png" />
+    <Content Include="IMG\list.png" />
+    <Content Include="IMG\paw.png" />
+    <Content Include="IMG\q1.png" />
+    <Content Include="IMG\ROOM.png" />
+    <Content Include="IMG\tail (2).png" />
+    <Content Include="IMG\tail.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+﻿<Window x:Class="_0212.Window7"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_0212"
+        mc:Ignorable="d"
+        Title="Window7" Height="450" Width="800">
+    <Grid>
+        <RadioButton x:Name="q11v1" Content="Beast" HorizontalAlignment="Left" Margin="47,113,0,0" VerticalAlignment="Top" GroupName="q11"/>
+        <RadioButton x:Name="q11v2" Content="Isaac" HorizontalAlignment="Left" Margin="47,73,0,0" VerticalAlignment="Top" GroupName="q11" RenderTransformOrigin="-0.162,1.662"/>
+        <RadioButton x:Name="q11v3" Content="Mother" HorizontalAlignment="Left" Margin="47,93,0,0" VerticalAlignment="Top" GroupName="q11" RenderTransformOrigin="0.5,0.5" Width="73">
+            <RadioButton.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="0.56"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </RadioButton.RenderTransform>
+        </RadioButton>
+        <RadioButton x:Name="q12v1" Content="Bethany" HorizontalAlignment="Left" Margin="119,194,0,0" VerticalAlignment="Top" GroupName="q12" Width="68"/>
+        <RadioButton x:Name="q12v2" Content="Eve" HorizontalAlignment="Left" Margin="204,194,0,0" VerticalAlignment="Top" GroupName="q12" RenderTransformOrigin="-0.162,1.662" />
+        <RadioButton x:Name="q12v3" Content="Eden" HorizontalAlignment="Left" Margin="34,194,0,0" VerticalAlignment="Top" GroupName="q12" Width="71"/>
+        <Button Content="Ответить" HorizontalAlignment="Center" Margin="0,375,0,0" VerticalAlignment="Top" Click="CheckButton_Click"/>
+        <TextBlock HorizontalAlignment="Left" Margin="34,20,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="57" Width="170"><Run Text=""/><Run Language="ru-ru" Text="Какого босса надо убить чтобы разблокировать персонажей Иаков и Исав  "/><LineBreak/><Run Language="ru-ru"/><Run/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" Margin="34,133,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="57" Width="170"><Run Language="ru-ru" Text="Единственный Альтернативный персонаж чья активка не портитивная"/><Run Text="  "/><LineBreak/><Run/><Run/></TextBlock>
+        <RadioButton x:Name="q13v1" Content="50%" HorizontalAlignment="Left" Margin="35,309,0,0" VerticalAlignment="Top" GroupName="q13" Width="71" RenderTransformOrigin="0.535,0.805"/>
+        <RadioButton x:Name="q13v2" Content="98%" HorizontalAlignment="Left" Margin="111,309,0,0" VerticalAlignment="Top" GroupName="q13" Width="71"  RenderTransformOrigin="0.535,0.805"/>
+        <RadioButton x:Name="q13v3" Content="2%" HorizontalAlignment="Left" Margin="182,309,0,0" VerticalAlignment="Top" GroupName="q13" Width="71" RenderTransformOrigin="0.535,0.805"/>
+        <TextBlock HorizontalAlignment="Left" Margin="34,230,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="71" Width="230"><Run Text="Предмет пауза не останавливает"/><Run Text=","/><Run Text=" а сильно замедляет слёзы. Сколько процентов скорости от изначальной"/><Run Language="ru-ru" Text=" остаётся у слезы после прожатия паузы?"/><Run Text=" "/><LineBreak/><Run/><LineBreak/><Run/><Run/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" Margin="473,20,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="57" Width="170"><Run Text="Как разблокировать персонажа The Lost? "/><LineBreak/><Run/><Run/></TextBlock>
+        <RadioButton x:Name="q14v1" Content="Пройти Sheol 5 раз" HorizontalAlignment="Left" Margin="473,69,0,0" VerticalAlignment="Top" GroupName="q14" RenderTransformOrigin="-0.162,1.662"/>
+        <RadioButton x:Name="q14v2" Content="Умереть с Missing Poster" HorizontalAlignment="Left" Margin="473,89,0,0" VerticalAlignment="Top" GroupName="q14" RenderTransformOrigin="-0.162,1.662"/>
+        <TextBlock HorizontalAlignment="Left" Margin="465,133,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="57" Width="170"><Run Text="Какой предмет 4 тира можно получить разрушая особые вилы камней? "/><LineBreak/><Run/><Run/></TextBlock>
+        <RadioButton x:Name="q15v1" Content="The D6" HorizontalAlignment="Left" Margin="465,197,0,0" VerticalAlignment="Top" GroupName="q15" RenderTransformOrigin="-0.162,1.662"/>
+        <RadioButton x:Name="q15v2" Content="Magic Mushroom" HorizontalAlignment="Left" Margin="465,238,0,0" VerticalAlignment="Top" GroupName="q15" RenderTransformOrigin="-0.162,1.662"/>
+        <RadioButton x:Name="q15v3" Content="Ipecac" HorizontalAlignment="Left" Margin="465,218,0,0" VerticalAlignment="Top" GroupName="q15" RenderTransformOrigin="-0.162,1.662"/>
+    </Grid>
+</Window>
